@@ -225,6 +225,9 @@ function renderSidebar(activePage) {
         <a href="pembukuan.html" class="menu-item-btn ${activePage === 'pembukuan' ? 'active' : ''}">
           <span class="menu-label-left">📒 <span>Pembukuan</span></span>
         </a>
+        <a href="manajemen-user.html" class="menu-item-btn ${activePage === 'manajemen-user' ? 'active' : ''}">
+          <span class="menu-label-left">👥 <span>Manajemen Unit & Personil</span></span>
+        </a>
         <button type="button" class="menu-item-btn" onclick="downloadBackupSourceCode()">
           <span class="menu-label-left">💾 <span>Backup Source Code</span></span>
         </button>` : ''}
